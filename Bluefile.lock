@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "bluefile_b3": "b3:f9170c31f6e9b2d29c47bab8a3add3fda851436d9db9ee03be704456e7e4ae3b",
+  "manifest": {
+    "schema": 1,
+    "name": "bidama-chokkan",
+    "version": "0.1.0",
+    "needs": {},
+    "when": "anytime",
+    "sources": {},
+    "packages": [
+      "bidamas"
+    ],
+    "runs": {},
+    "tools": [
+      "git"
+    ],
+    "checks": {},
+    "apps": {},
+    "catalog": "bidamas/CATALOG.md",
+    "coverage": "gen/test-beside.b"
+  },
+  "sources": {}
+}

@@ -1,0 +1,7 @@
+package("bidama-chokkan", "0.1.0")
+
+packages("bidamas")
+tool("git")
+catalog("bidamas/CATALOG.md")
+coverage("gen/test-beside.b")
+
