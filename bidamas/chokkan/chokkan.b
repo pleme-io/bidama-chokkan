@@ -9,6 +9,8 @@ use("kyohi", %i[enforce kinds refusal])
 use("moji", %i[drop_chars is_blank])
 use("retsu", %i[first flat_map is_empty last size])
 
+legacy_names("0.1.0", [%w[names_of kyohi::kinds]])
+
 def noul(instructions)
   {type: "noul", instructions:}
 end
@@ -32,10 +34,6 @@ ask: one call to a model; reply holds text, tool uses, usage.
 """
 def ask(name, question)
   [name, question]
-end
-
-def names_of(pairs)
-  map(first, pairs)
 end
 
 def repeats(xs)
@@ -78,7 +76,7 @@ def option_problems(name, options)
   else
     []
   end
-  dup_err = if repeats(names_of(options))
+  dup_err = if repeats(map(first, options))
     [refusal(:duplicate_option, "#{name}: an option is named twice")]
   else
     []
@@ -104,7 +102,7 @@ def problems(questions)
   if is_empty(questions)
     [refusal(:no_questions, "a request needs at least one question")]
   else
-    dup_err = if repeats(names_of(questions))
+    dup_err = if repeats(map(first, questions))
       [refusal(:duplicate_question, "a question is named twice")]
     else
       []

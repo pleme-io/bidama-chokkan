@@ -2,6 +2,12 @@
 
 Every bidama and level in this repository has a row here, carried from pleme-io/blue's `bidamas/NAMES.md` when the bidama moved.
 
+## Moved names
+
+| bidama | old | new | since |
+|---|---|---|---|
+| `chokkan` | `names_of` | `kyohi::kinds` | 0.1.0 |
+
 ## The ledger
 
 | name | kanji | gloss | swept | verdict | note |
