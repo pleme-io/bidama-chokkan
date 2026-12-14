@@ -321,7 +321,7 @@ test "every problem is named at once, not only the first"
     e
   end
   assert thrown.kind == :duplicate_question
-  assert thrown.message == join(map(kyohi::why, problems(qs)), "; ")
+  assert thrown.message == join(map(retsu::second, problems(qs)), "; ")
 end
 
 test "an answered body reads as typed answers"
