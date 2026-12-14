@@ -35,7 +35,7 @@ def ask(name, question)
 end
 
 def names_of(pairs)
-  map((p) -> first(p), pairs)
+  map(first, pairs)
 end
 
 def repeats(xs)
