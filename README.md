@@ -18,6 +18,10 @@ Then run `blue lock .` and load it from a `.b` file:
 use("chokkan", ...)
 ```
 
+Act on an answer only above a calibrated margin: the caller calibrates the
+probability per question (a conformal margin), never trusting the model's
+stated confidence; below the margin, escalate.
+
 ## Develop
 
 ```
